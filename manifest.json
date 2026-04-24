@@ -1,0 +1,20 @@
+{
+   "action": {
+      "default_icon": "48FreeveeSkipper.png",
+      "default_popup": "popup.html"
+   },
+   "content_scripts": [ {
+      "js": [ "options.js", "engine.js" ],
+      "matches": [ "*://*.zee5.com/*" ]
+   } ],
+   "description": "Automatically accelerate and mute ads on Zee5",
+   "host_permissions": [ "*://*.zee5.com/*" ],
+   "icons": {
+      "128": "128FreeveeSkipper.png",
+      "48": "48FreeveeSkipper.png"
+   },
+   "manifest_version": 3,
+   "name": "Ad Skipper for Zee5",
+   "permissions": [ "storage" ],
+   "version": "1.0.0"
+}
